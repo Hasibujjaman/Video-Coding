@@ -1,0 +1,5 @@
+Class,Video,QP,Original 32 (s),28 Encoded (s),Prediction (s),Proposed (s),ΔT (%)
+Class A1,Campfire_3840x2160_30_C_416x240,37,383.00,329.00,54.00,329.00,-14.10
+Class A1,Campfire_3840x2160_30_C_416x240,42,263.00,224.00,39.00,224.00,-14.83
+Class A1,Campfire_3840x2160_30_C_416x240,47,176.00,156.00,20.00,156.00,-11.36
+Class A1,Campfire_3840x2160_30_C_416x240,51,77.00,65.00,12.00,65.00,-15.58

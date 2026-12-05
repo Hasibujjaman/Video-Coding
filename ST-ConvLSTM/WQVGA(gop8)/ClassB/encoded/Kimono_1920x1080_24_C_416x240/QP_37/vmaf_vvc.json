@@ -1,0 +1,626 @@
+{
+  "version": "3.0.0",
+  "fps": 319.28,
+  "frames": [
+    {
+      "frameNum": 0,
+      "metrics": {
+        "integer_adm2": 0.932585,
+        "integer_adm_scale0": 0.906513,
+        "integer_adm_scale1": 0.886278,
+        "integer_adm_scale2": 0.930862,
+        "integer_adm_scale3": 0.962838,
+        "integer_motion2": 0.000000,
+        "integer_motion": 0.000000,
+        "integer_vif_scale0": 0.320887,
+        "integer_vif_scale1": 0.771370,
+        "integer_vif_scale2": 0.881171,
+        "integer_vif_scale3": 0.933793,
+        "vmaf": 74.061782
+      }
+    },
+    {
+      "frameNum": 1,
+      "metrics": {
+        "integer_adm2": 0.927844,
+        "integer_adm_scale0": 0.888086,
+        "integer_adm_scale1": 0.879948,
+        "integer_adm_scale2": 0.926131,
+        "integer_adm_scale3": 0.963018,
+        "integer_motion2": 5.460464,
+        "integer_motion": 5.526237,
+        "integer_vif_scale0": 0.310234,
+        "integer_vif_scale1": 0.743653,
+        "integer_vif_scale2": 0.860406,
+        "integer_vif_scale3": 0.919268,
+        "vmaf": 77.371410
+      }
+    },
+    {
+      "frameNum": 2,
+      "metrics": {
+        "integer_adm2": 0.930095,
+        "integer_adm_scale0": 0.897963,
+        "integer_adm_scale1": 0.867926,
+        "integer_adm_scale2": 0.932934,
+        "integer_adm_scale3": 0.966215,
+        "integer_motion2": 5.286873,
+        "integer_motion": 5.460464,
+        "integer_vif_scale0": 0.304278,
+        "integer_vif_scale1": 0.735852,
+        "integer_vif_scale2": 0.856207,
+        "integer_vif_scale3": 0.918105,
+        "vmaf": 77.471458
+      }
+    },
+    {
+      "frameNum": 3,
+      "metrics": {
+        "integer_adm2": 0.929153,
+        "integer_adm_scale0": 0.885177,
+        "integer_adm_scale1": 0.885396,
+        "integer_adm_scale2": 0.925608,
+        "integer_adm_scale3": 0.964849,
+        "integer_motion2": 4.970170,
+        "integer_motion": 5.286873,
+        "integer_vif_scale0": 0.300577,
+        "integer_vif_scale1": 0.730739,
+        "integer_vif_scale2": 0.850134,
+        "integer_vif_scale3": 0.914005,
+        "vmaf": 76.464948
+      }
+    },
+    {
+      "frameNum": 4,
+      "metrics": {
+        "integer_adm2": 0.921282,
+        "integer_adm_scale0": 0.891264,
+        "integer_adm_scale1": 0.872300,
+        "integer_adm_scale2": 0.909927,
+        "integer_adm_scale3": 0.960303,
+        "integer_motion2": 4.479271,
+        "integer_motion": 4.970170,
+        "integer_vif_scale0": 0.298681,
+        "integer_vif_scale1": 0.726937,
+        "integer_vif_scale2": 0.847319,
+        "integer_vif_scale3": 0.915074,
+        "vmaf": 74.350643
+      }
+    },
+    {
+      "frameNum": 5,
+      "metrics": {
+        "integer_adm2": 0.928070,
+        "integer_adm_scale0": 0.889450,
+        "integer_adm_scale1": 0.877661,
+        "integer_adm_scale2": 0.920793,
+        "integer_adm_scale3": 0.966599,
+        "integer_motion2": 4.192522,
+        "integer_motion": 4.479271,
+        "integer_vif_scale0": 0.295910,
+        "integer_vif_scale1": 0.725467,
+        "integer_vif_scale2": 0.844959,
+        "integer_vif_scale3": 0.909277,
+        "vmaf": 74.938871
+      }
+    },
+    {
+      "frameNum": 6,
+      "metrics": {
+        "integer_adm2": 0.929533,
+        "integer_adm_scale0": 0.886224,
+        "integer_adm_scale1": 0.877150,
+        "integer_adm_scale2": 0.927925,
+        "integer_adm_scale3": 0.965949,
+        "integer_motion2": 4.192522,
+        "integer_motion": 4.192522,
+        "integer_vif_scale0": 0.298219,
+        "integer_vif_scale1": 0.729974,
+        "integer_vif_scale2": 0.852376,
+        "integer_vif_scale3": 0.915104,
+        "vmaf": 75.894365
+      }
+    },
+    {
+      "frameNum": 7,
+      "metrics": {
+        "integer_adm2": 0.922946,
+        "integer_adm_scale0": 0.887376,
+        "integer_adm_scale1": 0.872140,
+        "integer_adm_scale2": 0.918566,
+        "integer_adm_scale3": 0.959283,
+        "integer_motion2": 4.367653,
+        "integer_motion": 4.367653,
+        "integer_vif_scale0": 0.299021,
+        "integer_vif_scale1": 0.730596,
+        "integer_vif_scale2": 0.850648,
+        "integer_vif_scale3": 0.911136,
+        "vmaf": 74.379043
+      }
+    },
+    {
+      "frameNum": 8,
+      "metrics": {
+        "integer_adm2": 0.936872,
+        "integer_adm_scale0": 0.892315,
+        "integer_adm_scale1": 0.887270,
+        "integer_adm_scale2": 0.941630,
+        "integer_adm_scale3": 0.969331,
+        "integer_motion2": 4.619818,
+        "integer_motion": 4.619818,
+        "integer_vif_scale0": 0.312578,
+        "integer_vif_scale1": 0.764597,
+        "integer_vif_scale2": 0.876785,
+        "integer_vif_scale3": 0.927723,
+        "vmaf": 79.465222
+      }
+    },
+    {
+      "frameNum": 9,
+      "metrics": {
+        "integer_adm2": 0.930233,
+        "integer_adm_scale0": 0.902429,
+        "integer_adm_scale1": 0.874229,
+        "integer_adm_scale2": 0.925271,
+        "integer_adm_scale3": 0.967368,
+        "integer_motion2": 4.633996,
+        "integer_motion": 4.771642,
+        "integer_vif_scale0": 0.299475,
+        "integer_vif_scale1": 0.735318,
+        "integer_vif_scale2": 0.855903,
+        "integer_vif_scale3": 0.915985,
+        "vmaf": 76.662977
+      }
+    },
+    {
+      "frameNum": 10,
+      "metrics": {
+        "integer_adm2": 0.927323,
+        "integer_adm_scale0": 0.886872,
+        "integer_adm_scale1": 0.878528,
+        "integer_adm_scale2": 0.921963,
+        "integer_adm_scale3": 0.965246,
+        "integer_motion2": 4.232638,
+        "integer_motion": 4.633996,
+        "integer_vif_scale0": 0.295439,
+        "integer_vif_scale1": 0.725360,
+        "integer_vif_scale2": 0.846751,
+        "integer_vif_scale3": 0.909989,
+        "vmaf": 74.948134
+      }
+    },
+    {
+      "frameNum": 11,
+      "metrics": {
+        "integer_adm2": 0.930954,
+        "integer_adm_scale0": 0.887116,
+        "integer_adm_scale1": 0.886801,
+        "integer_adm_scale2": 0.927915,
+        "integer_adm_scale3": 0.966246,
+        "integer_motion2": 3.742385,
+        "integer_motion": 4.232638,
+        "integer_vif_scale0": 0.294349,
+        "integer_vif_scale1": 0.721661,
+        "integer_vif_scale2": 0.842461,
+        "integer_vif_scale3": 0.907752,
+        "vmaf": 74.876103
+      }
+    },
+    {
+      "frameNum": 12,
+      "metrics": {
+        "integer_adm2": 0.929323,
+        "integer_adm_scale0": 0.885495,
+        "integer_adm_scale1": 0.883044,
+        "integer_adm_scale2": 0.927414,
+        "integer_adm_scale3": 0.964985,
+        "integer_motion2": 3.533458,
+        "integer_motion": 3.742385,
+        "integer_vif_scale0": 0.294327,
+        "integer_vif_scale1": 0.721993,
+        "integer_vif_scale2": 0.845443,
+        "integer_vif_scale3": 0.912139,
+        "vmaf": 74.746159
+      }
+    },
+    {
+      "frameNum": 13,
+      "metrics": {
+        "integer_adm2": 0.928578,
+        "integer_adm_scale0": 0.899276,
+        "integer_adm_scale1": 0.876410,
+        "integer_adm_scale2": 0.923488,
+        "integer_adm_scale3": 0.964569,
+        "integer_motion2": 3.533458,
+        "integer_motion": 3.533458,
+        "integer_vif_scale0": 0.293910,
+        "integer_vif_scale1": 0.725672,
+        "integer_vif_scale2": 0.849538,
+        "integer_vif_scale3": 0.914410,
+        "vmaf": 74.886749
+      }
+    },
+    {
+      "frameNum": 14,
+      "metrics": {
+        "integer_adm2": 0.924962,
+        "integer_adm_scale0": 0.901026,
+        "integer_adm_scale1": 0.865616,
+        "integer_adm_scale2": 0.927928,
+        "integer_adm_scale3": 0.955615,
+        "integer_motion2": 3.734130,
+        "integer_motion": 3.734130,
+        "integer_vif_scale0": 0.292417,
+        "integer_vif_scale1": 0.718084,
+        "integer_vif_scale2": 0.840091,
+        "integer_vif_scale3": 0.903754,
+        "vmaf": 73.307333
+      }
+    },
+    {
+      "frameNum": 15,
+      "metrics": {
+        "integer_adm2": 0.929421,
+        "integer_adm_scale0": 0.900236,
+        "integer_adm_scale1": 0.877269,
+        "integer_adm_scale2": 0.930628,
+        "integer_adm_scale3": 0.959374,
+        "integer_motion2": 4.177306,
+        "integer_motion": 4.177306,
+        "integer_vif_scale0": 0.293075,
+        "integer_vif_scale1": 0.719077,
+        "integer_vif_scale2": 0.841774,
+        "integer_vif_scale3": 0.908389,
+        "vmaf": 75.069777
+      }
+    },
+    {
+      "frameNum": 16,
+      "metrics": {
+        "integer_adm2": 0.932517,
+        "integer_adm_scale0": 0.900969,
+        "integer_adm_scale1": 0.878611,
+        "integer_adm_scale2": 0.922604,
+        "integer_adm_scale3": 0.970345,
+        "integer_motion2": 4.333440,
+        "integer_motion": 4.366117,
+        "integer_vif_scale0": 0.303410,
+        "integer_vif_scale1": 0.748871,
+        "integer_vif_scale2": 0.865227,
+        "integer_vif_scale3": 0.922418,
+        "vmaf": 77.542241
+      }
+    },
+    {
+      "frameNum": 17,
+      "metrics": {
+        "integer_adm2": 0.928758,
+        "integer_adm_scale0": 0.904381,
+        "integer_adm_scale1": 0.865955,
+        "integer_adm_scale2": 0.911710,
+        "integer_adm_scale3": 0.971176,
+        "integer_motion2": 4.333440,
+        "integer_motion": 4.333440,
+        "integer_vif_scale0": 0.293156,
+        "integer_vif_scale1": 0.717403,
+        "integer_vif_scale2": 0.841360,
+        "integer_vif_scale3": 0.909466,
+        "vmaf": 75.174428
+      }
+    },
+    {
+      "frameNum": 18,
+      "metrics": {
+        "integer_adm2": 0.927343,
+        "integer_adm_scale0": 0.898375,
+        "integer_adm_scale1": 0.866451,
+        "integer_adm_scale2": 0.911799,
+        "integer_adm_scale3": 0.968661,
+        "integer_motion2": 4.575979,
+        "integer_motion": 4.575979,
+        "integer_vif_scale0": 0.292369,
+        "integer_vif_scale1": 0.712743,
+        "integer_vif_scale2": 0.837662,
+        "integer_vif_scale3": 0.906786,
+        "vmaf": 74.849919
+      }
+    },
+    {
+      "frameNum": 19,
+      "metrics": {
+        "integer_adm2": 0.923163,
+        "integer_adm_scale0": 0.899795,
+        "integer_adm_scale1": 0.864859,
+        "integer_adm_scale2": 0.908825,
+        "integer_adm_scale3": 0.963405,
+        "integer_motion2": 5.137551,
+        "integer_motion": 5.137551,
+        "integer_vif_scale0": 0.292070,
+        "integer_vif_scale1": 0.707140,
+        "integer_vif_scale2": 0.833376,
+        "integer_vif_scale3": 0.904968,
+        "vmaf": 74.346562
+      }
+    },
+    {
+      "frameNum": 20,
+      "metrics": {
+        "integer_adm2": 0.928499,
+        "integer_adm_scale0": 0.901960,
+        "integer_adm_scale1": 0.869541,
+        "integer_adm_scale2": 0.924582,
+        "integer_adm_scale3": 0.964993,
+        "integer_motion2": 4.938959,
+        "integer_motion": 5.201727,
+        "integer_vif_scale0": 0.293128,
+        "integer_vif_scale1": 0.713429,
+        "integer_vif_scale2": 0.839218,
+        "integer_vif_scale3": 0.905240,
+        "vmaf": 75.401415
+      }
+    },
+    {
+      "frameNum": 21,
+      "metrics": {
+        "integer_adm2": 0.928830,
+        "integer_adm_scale0": 0.900323,
+        "integer_adm_scale1": 0.873030,
+        "integer_adm_scale2": 0.917220,
+        "integer_adm_scale3": 0.970579,
+        "integer_motion2": 4.722474,
+        "integer_motion": 4.938959,
+        "integer_vif_scale0": 0.292881,
+        "integer_vif_scale1": 0.713728,
+        "integer_vif_scale2": 0.839085,
+        "integer_vif_scale3": 0.907068,
+        "vmaf": 75.368486
+      }
+    },
+    {
+      "frameNum": 22,
+      "metrics": {
+        "integer_adm2": 0.927885,
+        "integer_adm_scale0": 0.900761,
+        "integer_adm_scale1": 0.872413,
+        "integer_adm_scale2": 0.918445,
+        "integer_adm_scale3": 0.967420,
+        "integer_motion2": 4.722474,
+        "integer_motion": 4.722474,
+        "integer_vif_scale0": 0.292127,
+        "integer_vif_scale1": 0.709873,
+        "integer_vif_scale2": 0.837671,
+        "integer_vif_scale3": 0.909669,
+        "vmaf": 75.343432
+      }
+    },
+    {
+      "frameNum": 23,
+      "metrics": {
+        "integer_adm2": 0.928826,
+        "integer_adm_scale0": 0.903399,
+        "integer_adm_scale1": 0.872919,
+        "integer_adm_scale2": 0.917037,
+        "integer_adm_scale3": 0.968776,
+        "integer_motion2": 5.556902,
+        "integer_motion": 5.556902,
+        "integer_vif_scale0": 0.294082,
+        "integer_vif_scale1": 0.708619,
+        "integer_vif_scale2": 0.837230,
+        "integer_vif_scale3": 0.908509,
+        "vmaf": 76.307977
+      }
+    },
+    {
+      "frameNum": 24,
+      "metrics": {
+        "integer_adm2": 0.932150,
+        "integer_adm_scale0": 0.903483,
+        "integer_adm_scale1": 0.865546,
+        "integer_adm_scale2": 0.924537,
+        "integer_adm_scale3": 0.972851,
+        "integer_motion2": 6.222176,
+        "integer_motion": 6.222176,
+        "integer_vif_scale0": 0.310074,
+        "integer_vif_scale1": 0.749967,
+        "integer_vif_scale2": 0.864318,
+        "integer_vif_scale3": 0.924219,
+        "vmaf": 79.531720
+      }
+    },
+    {
+      "frameNum": 25,
+      "metrics": {
+        "integer_adm2": 0.920210,
+        "integer_adm_scale0": 0.905331,
+        "integer_adm_scale1": 0.865747,
+        "integer_adm_scale2": 0.899897,
+        "integer_adm_scale3": 0.958431,
+        "integer_motion2": 6.514995,
+        "integer_motion": 6.514995,
+        "integer_vif_scale0": 0.300472,
+        "integer_vif_scale1": 0.719580,
+        "integer_vif_scale2": 0.840755,
+        "integer_vif_scale3": 0.907110,
+        "vmaf": 75.478742
+      }
+    },
+    {
+      "frameNum": 26,
+      "metrics": {
+        "integer_adm2": 0.922346,
+        "integer_adm_scale0": 0.906016,
+        "integer_adm_scale1": 0.866006,
+        "integer_adm_scale2": 0.915570,
+        "integer_adm_scale3": 0.956307,
+        "integer_motion2": 6.869861,
+        "integer_motion": 6.869861,
+        "integer_vif_scale0": 0.296331,
+        "integer_vif_scale1": 0.708445,
+        "integer_vif_scale2": 0.834084,
+        "integer_vif_scale3": 0.902640,
+        "vmaf": 75.801254
+      }
+    },
+    {
+      "frameNum": 27,
+      "metrics": {
+        "integer_adm2": 0.918389,
+        "integer_adm_scale0": 0.892444,
+        "integer_adm_scale1": 0.867671,
+        "integer_adm_scale2": 0.912612,
+        "integer_adm_scale3": 0.954891,
+        "integer_motion2": 6.715570,
+        "integer_motion": 6.892612,
+        "integer_vif_scale0": 0.296391,
+        "integer_vif_scale1": 0.709234,
+        "integer_vif_scale2": 0.834918,
+        "integer_vif_scale3": 0.904940,
+        "vmaf": 75.031256
+      }
+    },
+    {
+      "frameNum": 28,
+      "metrics": {
+        "integer_adm2": 0.920457,
+        "integer_adm_scale0": 0.899206,
+        "integer_adm_scale1": 0.871544,
+        "integer_adm_scale2": 0.907524,
+        "integer_adm_scale3": 0.958155,
+        "integer_motion2": 6.625348,
+        "integer_motion": 6.715570,
+        "integer_vif_scale0": 0.292648,
+        "integer_vif_scale1": 0.702691,
+        "integer_vif_scale2": 0.829803,
+        "integer_vif_scale3": 0.900546,
+        "vmaf": 74.918289
+      }
+    },
+    {
+      "frameNum": 29,
+      "metrics": {
+        "integer_adm2": 0.926234,
+        "integer_adm_scale0": 0.896398,
+        "integer_adm_scale1": 0.873016,
+        "integer_adm_scale2": 0.914637,
+        "integer_adm_scale3": 0.963208,
+        "integer_motion2": 6.191011,
+        "integer_motion": 6.625348,
+        "integer_vif_scale0": 0.293965,
+        "integer_vif_scale1": 0.714325,
+        "integer_vif_scale2": 0.840805,
+        "integer_vif_scale3": 0.909678,
+        "vmaf": 76.612737
+      }
+    },
+    {
+      "frameNum": 30,
+      "metrics": {
+        "integer_adm2": 0.926095,
+        "integer_adm_scale0": 0.894075,
+        "integer_adm_scale1": 0.885667,
+        "integer_adm_scale2": 0.901436,
+        "integer_adm_scale3": 0.964051,
+        "integer_motion2": 5.792787,
+        "integer_motion": 6.191011,
+        "integer_vif_scale0": 0.291146,
+        "integer_vif_scale1": 0.709938,
+        "integer_vif_scale2": 0.835456,
+        "integer_vif_scale3": 0.902490,
+        "vmaf": 75.499934
+      }
+    },
+    {
+      "frameNum": 31,
+      "metrics": {
+        "integer_adm2": 0.923769,
+        "integer_adm_scale0": 0.887844,
+        "integer_adm_scale1": 0.874179,
+        "integer_adm_scale2": 0.916236,
+        "integer_adm_scale3": 0.960029,
+        "integer_motion2": 5.792787,
+        "integer_motion": 5.792787,
+        "integer_vif_scale0": 0.293941,
+        "integer_vif_scale1": 0.711375,
+        "integer_vif_scale2": 0.834164,
+        "integer_vif_scale3": 0.903410,
+        "vmaf": 75.029775
+      }
+    }
+  ],
+  "pooled_metrics": {
+    "integer_adm2": {
+      "min": 0.918389,
+      "max": 0.936872,
+      "mean": 0.927333,
+      "harmonic_mean": 0.927324
+    },
+    "integer_adm_scale0": {
+      "min": 0.885177,
+      "max": 0.906513,
+      "mean": 0.896299,
+      "harmonic_mean": 0.896275
+    },
+    "integer_adm_scale1": {
+      "min": 0.864859,
+      "max": 0.887270,
+      "mean": 0.874410,
+      "harmonic_mean": 0.874384
+    },
+    "integer_adm_scale2": {
+      "min": 0.899897,
+      "max": 0.941630,
+      "mean": 0.920114,
+      "harmonic_mean": 0.920071
+    },
+    "integer_adm_scale3": {
+      "min": 0.954891,
+      "max": 0.972851,
+      "mean": 0.964221,
+      "harmonic_mean": 0.964210
+    },
+    "integer_motion2": {
+      "min": 0.000000,
+      "max": 6.869861,
+      "mean": 4.818826,
+      "harmonic_mean": 4.064274
+    },
+    "integer_motion": {
+      "min": 0.000000,
+      "max": 6.892612,
+      "mean": 4.949565,
+      "harmonic_mean": 4.163843
+    },
+    "integer_vif_scale0": {
+      "min": 0.291146,
+      "max": 0.320887,
+      "mean": 0.297861,
+      "harmonic_mean": 0.297825
+    },
+    "integer_vif_scale1": {
+      "min": 0.702691,
+      "max": 0.771370,
+      "mean": 0.724491,
+      "harmonic_mean": 0.724338
+    },
+    "integer_vif_scale2": {
+      "min": 0.829803,
+      "max": 0.881171,
+      "mean": 0.846472,
+      "harmonic_mean": 0.846392
+    },
+    "integer_vif_scale3": {
+      "min": 0.900546,
+      "max": 0.933793,
+      "mean": 0.911408,
+      "harmonic_mean": 0.911378
+    },
+    "vmaf": {
+      "min": 73.307333,
+      "max": 79.531720,
+      "mean": 75.660411,
+      "harmonic_mean": 75.635908
+    }
+  },
+  "aggregate_metrics": {
+  }
+}

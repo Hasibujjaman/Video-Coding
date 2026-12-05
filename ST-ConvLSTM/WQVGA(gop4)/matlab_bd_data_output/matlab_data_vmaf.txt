@@ -1,0 +1,130 @@
+% --- Class A ---
+classes(1).className = 'Class A';
+classes(1).sequences = struct();
+classes(1).sequences(1).name  = 'Traffic';
+classes(1).sequences(1).R1    = [366.0675; 177.0225; 80.2200; 41.4150];
+classes(1).sequences(1).VMAF1 = [76.9538; 58.2455; 33.5940; 14.5954];
+classes(1).sequences(1).R2    = [349.1850; 170.0250; 76.6800; 39.1500];
+classes(1).sequences(1).VMAF2 = [75.9286; 57.8438; 33.5409; 14.7403];
+
+
+% --- Class A1 ---
+classes(2).className = 'Class A1';
+classes(2).sequences = struct();
+classes(2).sequences(1).name  = 'Campfire';
+classes(2).sequences(1).R1    = [377.0775; 176.5050; 85.8000; 47.7600];
+classes(2).sequences(1).VMAF1 = [85.8922; 69.4022; 49.8152; 33.8133];
+classes(2).sequences(1).R2    = [292.3575; 138.2025; 67.9350; 38.3850];
+classes(2).sequences(1).VMAF2 = [68.0063; 55.3977; 40.1819; 27.4394];
+
+
+% --- Class A2 ---
+classes(3).className = 'Class A2';
+classes(3).sequences = struct();
+classes(3).sequences(1).name  = 'CatRobot';
+classes(3).sequences(1).R1    = [515.8350; 269.5050; 132.9000; 73.4400];
+classes(3).sequences(1).VMAF1 = [79.7664; 64.4750; 43.6857; 24.0499];
+classes(3).sequences(1).R2    = [485.2800; 255.9600; 127.1100; 70.0500];
+classes(3).sequences(1).VMAF2 = [79.1612; 64.2927; 43.7600; 24.3080];
+
+classes(3).sequences(2).name  = 'DaylightRoad2';
+classes(3).sequences(2).R1    = [439.6050; 202.6950; 90.4650; 49.6500];
+classes(3).sequences(2).VMAF1 = [77.1685; 58.2954; 32.9055; 16.6678];
+classes(3).sequences(2).R2    = [394.2600; 182.7450; 82.0050; 45.0900];
+classes(3).sequences(2).VMAF2 = [75.4444; 57.3868; 32.5775; 16.6478];
+
+
+% --- Class B ---
+classes(4).className = 'Class B';
+classes(4).sequences = struct();
+classes(4).sequences(1).name  = 'BasketballDrive';
+classes(4).sequences(1).R1    = [396.9625; 215.5000; 108.4375; 61.9375];
+classes(4).sequences(1).VMAF1 = [85.2754; 68.0315; 47.0472; 27.9281];
+classes(4).sequences(1).R2    = [333.8250; 184.1750; 94.4125; 54.6500];
+classes(4).sequences(1).VMAF2 = [78.0876; 62.8268; 44.2921; 26.8571];
+
+classes(4).sequences(2).name  = 'BQTerrace';
+classes(4).sequences(2).R1    = [606.8700; 293.1600; 139.7550; 77.0700];
+classes(4).sequences(2).VMAF1 = [81.9271; 67.5410; 46.5488; 26.5416];
+classes(4).sequences(2).R2    = [588.9450; 288.1950; 137.1900; 74.8200];
+classes(4).sequences(2).VMAF2 = [81.2208; 67.2428; 46.4794; 26.6657];
+
+classes(4).sequences(3).name  = 'Cactus';
+classes(4).sequences(3).R1    = [525.4750; 257.9875; 115.0500; 60.5500];
+classes(4).sequences(3).VMAF1 = [79.3618; 60.8979; 38.6972; 20.3698];
+classes(4).sequences(3).R2    = [475.2125; 236.8625; 104.9500; 55.3625];
+classes(4).sequences(3).VMAF2 = [76.5618; 59.0759; 37.8252; 20.1623];
+
+classes(4).sequences(4).name  = 'MarketPlace';
+classes(4).sequences(4).R1    = [340.6500; 161.6700; 74.6700; 44.1750];
+classes(4).sequences(4).VMAF1 = [78.0107; 59.4139; 38.7564; 26.7313];
+classes(4).sequences(4).R2    = [308.2350; 147.0300; 69.1950; 40.4250];
+classes(4).sequences(4).VMAF2 = [74.1327; 56.8316; 37.7390; 26.1949];
+
+classes(4).sequences(5).name  = 'Kimono';
+classes(4).sequences(5).R1    = [213.9900; 84.9360; 34.6140; 18.5820];
+classes(4).sequences(5).VMAF1 = [76.2403; 56.1843; 34.8608; 21.4699];
+classes(4).sequences(5).R2    = [182.4180; 73.9440; 31.1880; 16.7820];
+classes(4).sequences(5).VMAF2 = [71.4584; 52.9936; 33.1025; 20.6444];
+
+classes(4).sequences(6).name  = 'ParkScene';
+classes(4).sequences(6).R1    = [151.6920; 58.5420; 25.9620; 15.2760];
+classes(4).sequences(6).VMAF1 = [68.6756; 46.6334; 25.6879; 9.0793];
+classes(4).sequences(6).R2    = [142.0260; 55.1100; 24.5640; 14.2860];
+classes(4).sequences(6).VMAF2 = [68.6054; 46.8093; 26.0646; 9.5842];
+
+
+% --- Class C ---
+classes(5).className = 'Class C';
+classes(5).sequences = struct();
+classes(5).sequences(1).name  = 'BasketballDrill';
+classes(5).sequences(1).R1    = [461.2625; 247.2625; 108.8750; 55.2250];
+classes(5).sequences(1).VMAF1 = [77.9366; 58.3929; 34.5687; 17.6878];
+classes(5).sequences(1).R2    = [403.7375; 218.2750; 96.9750; 48.9250];
+classes(5).sequences(1).VMAF2 = [70.1024; 53.1559; 32.1454; 16.6559];
+
+classes(5).sequences(2).name  = 'BQMall';
+classes(5).sequences(2).R1    = [648.1650; 340.2000; 166.6200; 88.7100];
+classes(5).sequences(2).VMAF1 = [82.3015; 65.7235; 43.0184; 23.8939];
+classes(5).sequences(2).R2    = [586.3800; 309.0300; 152.2650; 81.4500];
+classes(5).sequences(2).VMAF2 = [79.5473; 63.8870; 41.9521; 23.4454];
+
+classes(5).sequences(3).name  = 'PartyScene';
+classes(5).sequences(3).R1    = [1012.5750; 416.6500; 144.8875; 67.5375];
+classes(5).sequences(3).VMAF1 = [76.8271; 56.9747; 31.7347; 15.4223];
+classes(5).sequences(3).R2    = [891.5125; 376.4625; 133.4125; 63.0000];
+classes(5).sequences(3).VMAF2 = [73.7526; 55.3541; 31.3997; 15.6809];
+
+classes(5).sequences(4).name  = 'RaceHorses';
+classes(5).sequences(4).R1    = [435.7650; 221.7750; 107.7525; 59.6925];
+classes(5).sequences(4).VMAF1 = [92.1453; 75.3374; 55.8325; 39.0705];
+classes(5).sequences(4).R2    = [364.3575; 189.1950; 92.0625; 52.3800];
+classes(5).sequences(4).VMAF2 = [79.3236; 66.0464; 49.9697; 35.8991];
+
+
+% --- Class D ---
+classes(6).className = 'Class D';
+classes(6).sequences = struct();
+classes(6).sequences(1).name  = 'BasketballPass';
+classes(6).sequences(1).R1    = [307.9250; 164.2125; 79.8375; 45.9125];
+classes(6).sequences(1).VMAF1 = [77.5377; 60.8439; 39.2608; 20.8117];
+classes(6).sequences(1).R2    = [276.7000; 150.0875; 73.0000; 41.7375];
+classes(6).sequences(1).VMAF2 = [74.2332; 58.4811; 37.9931; 20.0880];
+
+classes(6).sequences(2).name  = 'RaceHorses';
+classes(6).sequences(2).R1    = [394.3425; 208.0725; 103.9350; 59.2050];
+classes(6).sequences(2).VMAF1 = [91.7228; 74.7423; 55.3173; 38.6587];
+classes(6).sequences(2).R2    = [332.8725; 179.1000; 89.7975; 52.1625];
+classes(6).sequences(2).VMAF2 = [79.3132; 65.8123; 49.8402; 35.6798];
+
+classes(6).sequences(3).name  = 'BlowingBubbles';
+classes(6).sequences(3).R1    = [543.0625; 258.4125; 111.0375; 58.1125];
+classes(6).sequences(3).VMAF1 = [76.9142; 57.1214; 32.9189; 13.4335];
+classes(6).sequences(3).R2    = [482.0875; 231.6625; 100.7750; 53.0500];
+classes(6).sequences(3).VMAF2 = [72.6406; 54.2665; 31.7429; 12.9415];
+
+classes(6).sequences(4).name  = 'BQSquare';
+classes(6).sequences(4).R1    = [874.4850; 482.1600; 240.6600; 128.1600];
+classes(6).sequences(4).VMAF1 = [84.6711; 72.0073; 51.8375; 30.1456];
+classes(6).sequences(4).R2    = [830.7150; 465.0900; 231.4050; 123.4050];
+classes(6).sequences(4).VMAF2 = [83.1303; 70.9342; 51.1185; 29.9115];

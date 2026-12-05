@@ -1,0 +1,48 @@
+
+VVCSoftware: VTM Encoder Version 20.2 [Linux][GCC 11.4.0][64 bit] [SIMD=AVX2] 
+
+TOOL CFG: IBD:0 HAD:1 RDQ:1 RDQTS:1 RDpenalty:0 LQP:0 SQP:0 ASR:0 MinSearchWindow:8 RestrictMESampling:0 FEN:1 ECU:0 FDM:1 ESD:0 TransformSkip:1 TransformSkipFast:1 TransformSkipLog2MaxSize:5 ChromaTS:1 BDPCM:0 Tiles: 1x1 Slices: 1 MCTS:0 SAO:1 ALF:1 CCALF:1 MaxNumALFAPS 8 AlfapsIDShift 0 ConstantJointCbCrSignFlagWPP:0 WPB:0 PME:2  WaveFrontSynchro:0 WaveFrontSubstreams:1 ScalingList:0 TMVPMode:1  DQ:1  SignBitHidingFlag:0 RecalQP:0 
+TOOL CFG: LFNST:0 MMVD:1 Affine:1 AffineType:1 AdaptBypassAffineMe:0 PROF:1 SbTMVP:1 DualITree:1 IMV:1 BIO:0 LMChroma:1 HorCollocatedChroma:1 VerCollocatedChroma:0 MTS:1(explicit intra) SBT:1 ISP:1 SMVD:0 CompositeLTReference:0 Bcw:0 BcwFast:0 LADF:0 CIIP:1 Geo:0 AllowDisFracMMVD:1 AffineAmvr:0 AffineAmvrEncOpt:0 AffineAmvp:1 DMVR:0 MmvdDisNum:6 JointCbCr:1 ACT:0 PLT:0 IBC:0 HashME:0 WrapAround:0 VirtualBoundariesEnabledFlag:0 VirtualBoundariesPresentInSPSFlag:1 vertical virtual boundaries:[ ] horizontal virtual boundaries:[ ] Reshape:1 (Signal:SDR Opt:0 CSoffset:1) MRL:1 MIP:0 EncDbOpt:1 
+FAST TOOL CFG: LCTUFast:1 FastMrg:1 MaxMergeRdCandNumTotal:5 MergeRdCandQuotaRegular:4 MergeRdCandQuotaRegularSmallBlk:4 MergeRdCandQuotaSubBlk:2 MergeRdCandQuotaCiip:1 MergeRdCandQuotaGpm:8 PBIntraFast:1 IMV4PelFast:1 MTSMaxCand: 3(intra) 4(inter) ISPFast:0 AMaxBT:1 E0023FastEnc:1 ContentBasedFastQtbt:0 UseNonLinearAlfLuma:1 UseNonLinearAlfChroma:1 MaxNumAlfAlternativesChroma:8 TTFastSkip:31 TTFastSkipThr:1.075 FastLocalDualTree:2 RPR:0 TemporalFilter:4/0 SEI CTI:0 BIM:0 SEI FGC:0 SEI processing Order:0 
+
+
+ started @ Wed Jul 22 10:31:10 2026
+POC    0 LId:  0 TId: 0 ( IDR_N_LP, I-SLICE, QP 42 )      10272 bits [Y 30.5820 dB    U 36.5994 dB    V 36.2923 dB] [ET     4 ] [L0] [L1]
+POC    1 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1160 bits [Y 30.3747 dB    U 36.5753 dB    V 36.3198 dB] [ET     2 ] [L0 0c] [L1]
+POC    2 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1336 bits [Y 30.4174 dB    U 36.6595 dB    V 36.3531 dB] [ET     2 ] [L0 1c 0] [L1]
+POC    3 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1312 bits [Y 30.4054 dB    U 36.6549 dB    V 36.4172 dB] [ET     2 ] [L0 2c 1 0] [L1]
+POC    4 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1208 bits [Y 30.3947 dB    U 36.6396 dB    V 36.4031 dB] [ET     2 ] [L0 3c 2 1 0] [L1]
+POC    5 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1032 bits [Y 30.3679 dB    U 36.5728 dB    V 36.3478 dB] [ET     3 ] [L0 4c 3 2 1 0] [L1]
+POC    6 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1264 bits [Y 30.4112 dB    U 36.6342 dB    V 36.2482 dB] [ET     3 ] [L0 5c 4 3 2 1 0] [L1]
+POC    7 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1496 bits [Y 30.4412 dB    U 36.6176 dB    V 36.3417 dB] [ET     4 ] [L0 6c 5 4 3 2 1 0] [L1]
+POC    8 LId:  0 TId: 0 ( CRA, I-SLICE, QP 42 )       9400 bits [Y 30.7528 dB    U 36.9117 dB    V 36.9524 dB] [ET     3 ] [L0] [L1]
+POC    9 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1440 bits [Y 30.7131 dB    U 37.1169 dB    V 37.1347 dB] [ET     2 ] [L0 8c] [L1]
+POC   10 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1480 bits [Y 30.7148 dB    U 37.1656 dB    V 37.0971 dB] [ET     2 ] [L0 9c 8] [L1]
+POC   11 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1432 bits [Y 30.6160 dB    U 37.1331 dB    V 36.9935 dB] [ET     3 ] [L0 10c 9 8] [L1]
+POC   12 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1376 bits [Y 30.5047 dB    U 37.2134 dB    V 36.9710 dB] [ET     2 ] [L0 11c 10 9 8] [L1]
+POC   13 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1128 bits [Y 30.3767 dB    U 37.2405 dB    V 36.9956 dB] [ET     2 ] [L0 12c 11 10 9 8] [L1]
+POC   14 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1184 bits [Y 30.4116 dB    U 37.1518 dB    V 36.9143 dB] [ET     2 ] [L0 13c 12 11 10 9 8] [L1]
+POC   15 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1024 bits [Y 30.4174 dB    U 37.1321 dB    V 36.8253 dB] [ET     2 ] [L0 14c 13 12 11 10 9 8] [L1]
+POC   16 LId:  0 TId: 0 ( CRA, I-SLICE, QP 42 )       9664 bits [Y 30.6193 dB    U 36.8926 dB    V 36.7562 dB] [ET     4 ] [L0] [L1]
+POC   17 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1072 bits [Y 30.5124 dB    U 36.9257 dB    V 36.7930 dB] [ET     3 ] [L0 16c] [L1]
+POC   18 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1168 bits [Y 30.4560 dB    U 37.0027 dB    V 36.6613 dB] [ET     2 ] [L0 17c 16] [L1]
+POC   19 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1272 bits [Y 30.4703 dB    U 37.0903 dB    V 36.6076 dB] [ET     2 ] [L0 18c 17 16] [L1]
+POC   20 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1000 bits [Y 30.3124 dB    U 37.0628 dB    V 36.6535 dB] [ET     3 ] [L0 19c 18 17 16] [L1]
+POC   21 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1336 bits [Y 30.3920 dB    U 36.9899 dB    V 36.7620 dB] [ET     2 ] [L0 20c 19 18 17 16] [L1]
+POC   22 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1016 bits [Y 30.2774 dB    U 36.9829 dB    V 36.6837 dB] [ET     2 ] [L0 21c 20 19 18 17 16] [L1]
+POC   23 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1096 bits [Y 30.2366 dB    U 36.9879 dB    V 36.5952 dB] [ET     3 ] [L0 22c 21 20 19 18 17 16] [L1]
+POC   24 LId:  0 TId: 0 ( CRA, I-SLICE, QP 42 )       9872 bits [Y 30.5570 dB    U 37.0572 dB    V 36.8121 dB] [ET     3 ] [L0] [L1]
+POC   25 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )        792 bits [Y 30.4663 dB    U 37.0900 dB    V 36.7643 dB] [ET     2 ] [L0 24c] [L1]
+POC   26 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1136 bits [Y 30.4797 dB    U 37.0999 dB    V 36.7148 dB] [ET     2 ] [L0 25c 24] [L1]
+POC   27 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1048 bits [Y 30.4765 dB    U 37.1276 dB    V 36.6282 dB] [ET     1 ] [L0 26c 25 24] [L1]
+POC   28 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1104 bits [Y 30.5025 dB    U 37.1749 dB    V 36.6204 dB] [ET     2 ] [L0 27c 26 25 24] [L1]
+POC   29 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )        880 bits [Y 30.3805 dB    U 37.2098 dB    V 36.6076 dB] [ET     2 ] [L0 28c 27 26 25 24] [L1]
+POC   30 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1232 bits [Y 30.5001 dB    U 37.2060 dB    V 36.5169 dB] [ET     3 ] [L0 29c 28 27 26 25 24] [L1]
+POC   31 LId:  0 TId: 0 ( TRAIL, P-SLICE, QP 42 )       1288 bits [Y 30.5338 dB    U 37.1652 dB    V 36.6714 dB] [ET     4 ] [L0 30c 29 28 27 26 25 24] [L1]
+
+LayerId  0
+	Total Frames |  Bitrate      Y-PSNR   U-PSNR   V-PSNR   YUV-PSNR 
+	32           a  113.3125     30.4711  36.9714  36.6705  31.7535  
+
+ finished @ Wed Jul 22 10:32:46 2026
+ Total Time:       95.733 sec. [user]       95.737 sec. [elapsed]
